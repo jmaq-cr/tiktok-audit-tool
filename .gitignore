@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+ENV/
+env/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Downloads & evidence folders (keep repo clean)
+downloads/
+27-6/
+*.mp4
+*.pdf
+*_metadata.json
+
+# OS files
+.DS_Store
+Thumbs.db
